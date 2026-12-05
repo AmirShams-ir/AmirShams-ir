@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @AmirShams-ir
 - 👀 I’m interested in Bioinformatics and Medical and Genetics
-- 🌱 I’m currently PhD student at NIGEB
+- 🌱 I’have MD/Phd, Msc, Bsc in Medical and Genetics Science
 - 💞️ I’m looking to collaborate on AI Programming in Bioinformatics
 - 📫 How to reach me 
 https://amirshams.ir/
